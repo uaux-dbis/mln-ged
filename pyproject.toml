@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "extending-ged-to-mlns"
+version = "0.1.0"
+description = "Reference implementation of Graph Edit Distance (GED) for Multilayer and Multiplex Networks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyomo",
+    "highspy",
+    "networkx",
+    "scipy",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["mln_config", "mln_ged", "mln_flatten_ged"]
